@@ -1,0 +1,20 @@
+docker là gì? 
+Docker is an open platform for developing, shipping, and running applications. Docker enables you to separate your applications from your infrastructure. (according to Docker docs)
+
+docker-composer là gì?
+Docker Compose is a tool for defining and running multi-container applications. 
+
+what is ubuntu?
+Ubuntu is the modern, open source operating system on Linux
+
+what is Linux?
+It's also an operating system
+
+what is BSD ?
+it's also an os which is based on Unix 
+
+what is *nix ?
+it's Unix-like because it can work like Unix but can't be called Unix 
+
+macOS ?
+it's *nix 

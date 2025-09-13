@@ -1,0 +1,7 @@
+services:
+  myservice:
+    build: .
+    ports:
+      - "5901:5901" 
+      - "2222:22"
+
